@@ -1,0 +1,26 @@
+body {
+  color: white;
+  font-family: Arial;
+}
+
+.box {
+  width: 300px;
+  margin: 100px auto;
+  padding: 20px;
+  background: #000000;
+  border-radius: 10%;
+}
+
+input {
+  margin: 5px 0;
+}
+
+button {
+  margin-top: 10px;
+  padding: 6px;
+}
+
+p {
+  margin-top: 10px;
+  word-break: break-all;
+}
