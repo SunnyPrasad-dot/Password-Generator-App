@@ -15,7 +15,7 @@ export function PassGenApp() {
 
     let allChars = small;
     let result = "" ;
-    
+
     result += capital[Math.floor(Math.random() * capital.length)];    // One Letter Capital 
 
     if (number) {
@@ -29,7 +29,7 @@ export function PassGenApp() {
     }
 
     for (let i = result.length; i < length; i++) {
-      let randomIndex = Math.floor(Math.random() * allChars.length);   
+      let randomIndex = Math.floor(Math.random() * allChars.length);   // To Complete Passward Length
       result += allChars[randomIndex];
     }
 
